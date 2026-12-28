@@ -1,55 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TeamFlow | Turn team chaos into flow</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="TeamFlow helps teams organize projects, assign tasks, and track progress in one shared space."
+    >
+
+    <meta name="theme-color" content="#171C2E">
+
+    <title>TeamFlow | Turn Team Chaos Into Flow</title>
+
+    <!-- Website Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Website JavaScript -->
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-  <header>
-    <a href="#">TeamFlow</a>
-    <nav aria-label="Main">
-      <a href="#features">Features</a>
-      <a href="#about">About</a>
-      <a href="#">Log in</a>
-    </nav>
-  </header>
+    <!-- Header -->
+    <header class="site-header">
 
-  <main>
-    <section id="hero">
-      <h1>Turn team chaos into flow.</h1>
-      <p>Plan projects, assign tasks and track progress in one shared space.</p>
-      <a href="#features">Get started</a>
-    </section>
+        <a href="#home" class="logo" aria-label="TeamFlow home">
+            <img src="assets/images/logo.svg" alt="TeamFlow logo">
+        </a>
 
-    <section id="features">
-      <h2>Everything your team needs</h2>
-      <article>
-        <h3>Visual boards</h3>
-        <p>See every task move from idea to done.</p>
-      </article>
-      <article>
-        <h3>Clear ownership</h3>
-        <p>Assign each task so everyone knows who does what.</p>
-      </article>
-      <article>
-        <h3>Progress at a glance</h3>
-        <p>Spot delays early with simple project insights.</p>
-      </article>
-    </section>
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#login">Log in</a>
+        </nav>
 
-    <section id="about">
-      <h2>About TeamFlow</h2>
-      <p>TeamFlow helps teams organize their work and finish it together.</p>
-    </section>
-  </main>
+        <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            aria-pressed="true"
+        >
+            <span aria-hidden="true">☀️</span>
+        </button>
 
-  <footer>
-    <p>&copy; 2026 TeamFlow. All rights reserved.</p>
-  </footer>
+    </header>
 
-  <script src="js/script.js" defer></script>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <p class="hero-badge">
+                Project management made simple
+            </p>
+
+            <h1>
+                Turn team chaos <span>into flow.</span>
+            </h1>
+
+            <p class="hero-description">
+                Plan projects, assign tasks, and track progress
+                in one shared space.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#signup" class="button button-primary">
+                    Get started
+                </a>
+
+                <a href="#features" class="button button-secondary">
+                    Explore features
+                </a>
+            </div>
+
+            <!-- Dashboard Preview -->
+            <div class="hero-preview">
+
+                <!-- Visual illustration will go here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+
+            <div class="section-heading">
+                <h2>Everything your team needs</h2>
+
+                <p>
+                    Simple tools to help your team stay organized
+                    and accomplish more together.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <h3>Visual boards</h3>
+
+                    <p>
+                        See every task move from idea to done.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Clear ownership</h3>
+
+                    <p>
+                        Assign each task so everyone knows
+                        who does what.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Progress at a glance</h3>
+
+                    <p>
+                        Spot delays early with simple
+                        project insights.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+
+            <h2>About TeamFlow</h2>
+
+            <p>
+                TeamFlow helps teams organize their work
+                and finish it together.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>
+            &copy; 2026 TeamFlow. All rights reserved.
+        </p>
+
+    </footer>
+
 </body>
 </html>
